@@ -1,0 +1,179 @@
+/* .chat{
+    border:1px solid black;
+    border-radius: 10px;
+    padding:10px;
+    margin:10px;
+    background-color: rgb(184, 218, 248);
+    width: 300px;
+    height: 280px;
+}
+.chat h3{
+    margin:0;
+    padding:0;
+    color: darkblue;
+}
+.chat p{
+    font-size: 16px;
+    color: black;
+}
+.msg{
+    background-color: rgb(112, 123, 243);
+    border-radius: 4px;
+    padding-left: 5px;
+}
+.btn{
+    background-color: rgb(163, 181, 188);
+    border: none;
+    padding: 8px 16px;
+    margin-left: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn:hover{
+    background-color: rgb(103, 117, 122);
+    color: white;
+} */
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    padding:40px;
+}
+
+/* Heading */
+h3{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:30px;
+    color:#075E54;
+}
+
+/* New Chat Button */
+.btn{
+    display:block;
+    margin:auto;
+    padding:12px 28px;
+    background:#25D366;
+    border:none;
+    border-radius:25px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn:hover{
+    background:#1ebe5d;
+    transform:translateY(-3px);
+}
+
+/* Chat Card */
+.chat{
+    max-width:700px;
+    margin:25px auto;
+    padding:20px;
+    border-radius:18px;
+    background:white;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.chat:hover{
+    transform:translateY(-6px);
+}
+
+/* Message Bubble */
+.msg{
+    background:#dcf8c6;
+    padding:15px;
+    border-radius:12px;
+    margin:12px 0;
+    position:relative;
+    font-size:16px;
+}
+
+/* Sender + Receiver */
+.chat i{
+    color:#128C7E;
+    font-weight:500;
+}
+
+/* Buttons container */
+.msg form{
+    display:inline;
+}
+
+/* Edit Button */
+.msg button{
+    padding:6px 14px;
+    border:none;
+    border-radius:8px;
+    margin-top:8px;
+    margin-right:8px;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.25s;
+}
+
+/* Edit */
+.msg form:first-child button{
+    background:#3498db;
+    color:white;
+}
+
+.msg form:first-child button:hover{
+    background:#2c80b4;
+}
+
+/* Delete */
+.msg form:last-child button{
+    background:#e74c3c;
+    color:white;
+}
+
+.msg form:last-child button:hover{
+    background:#c0392b;
+}
+
+/* Time + Date */
+.chat p:last-child,
+.chat p:nth-last-child(2){
+    color:gray;
+    font-size:13px;
+}
+
+/* Divider */
+hr{
+    border:none;
+    height:1px;
+    background:#eee;
+    margin:10px 0;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .chat{
+        padding:15px;
+    }
+
+    h3{
+        font-size:24px;
+    }
+}
